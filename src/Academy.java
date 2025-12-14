@@ -123,7 +123,7 @@ public class Academy {
 	
 	public void listStudents() {
 		if (studentCount == 0) {
-			System.out.println("등록된 학생이 없다.");
+			System.out.println("등록된 학생이 없습니다.");
 			return;
 		}
 		for (int i = 0; i < studentCount; i++) {
@@ -134,7 +134,7 @@ public class Academy {
 	
 	public void listCourses() {
 		if (courseCount == 0) {
-			System.out.println("등록된 과정이 없다.");
+			System.out.println("등록된 과정이 없습니다.");
 			return;
 		}
 		for (int i = 0; i < courseCount; i++) {
@@ -151,7 +151,7 @@ public class Academy {
 	public void listEnrollmentsByStudent(int studentId) {
 		Student s = getStudentById(studentId);
 		if (s == null) {
-			System.out.println("학생 ID가 유효하지 않다.");
+			System.out.println("학생 ID가 유효하지 않습니다.");
 			return;
 		}
 		
@@ -169,13 +169,13 @@ public class Academy {
 			}
 		}
 		
-		if (printed == 0) System.out.println("수강 내역이 없다.");
+		if (printed == 0) System.out.println("수강 내역이 없습니다.");
 	}
 	
 	public void listEnrollmentByCourse(int courseId) {
 		Course c = getCourseById(courseId);
 		if (c == null) {
-			System.out.println("과정 ID가 유효하지 않다.");
+			System.out.println("과정 ID가 유효하지 않습니다.");
 			return;
 		}
 		
@@ -192,13 +192,13 @@ public class Academy {
 			}
 		}
 		
-		if (printed == 0) System.out.println("수강생이 없다.");
+		if (printed == 0) System.out.println("수강생이 없습니다.");
 	}
 	
 	public void showCourseStats(int courseId) {
 		Course c = getCourseById(courseId);
 		if (c == null) {
-			System.out.println("과정 ID가 유효하지 않다.");
+			System.out.println("과정 ID가 유효하지 않습니다.");
 			return;
 		}
 		
@@ -226,7 +226,7 @@ public class Academy {
 		System.out.println("수강 인원: " + enrolled + "/" + c.getMaxSeats());
 		
 		if (scored == 0) {
-			System.out.println("점수 입력 데이터가 없다.");
+			System.out.println("점수 입력 데이터가 없습니다.");
 			return;
 		}
 		
@@ -240,7 +240,7 @@ public class Academy {
 	public void showStudentStats(int studentId) {
 		Student s = getStudentById(studentId);
 		if (s == null) {
-			System.out.println("학생 ID가 유효하지 않다.");
+			System.out.println("학생 ID가 유효하지 않습니다.");
 			return;
 		}
 		
@@ -268,7 +268,7 @@ public class Academy {
 		System.out.println("수강 과목 수: " + enrolled);
 		
 		if (scored == 0) {
-			System.out.println("점수 입력 데이터가 없다.");
+			System.out.println("점수 입력 데이터가 없습니다.");
 			return;
 		}
 		
@@ -283,7 +283,7 @@ public class Academy {
 		if (keyword == null) keyword = "";
 		keyword = keyword.trim();
 		if (keyword.length() == 0) {
-			System.out.println("검색어가 비어 있다.");
+			System.out.println("검색어가 비어 있습니다.");
 			return;
 		}
 		
@@ -296,7 +296,7 @@ public class Academy {
 			}
 		}
 		
-		if (printed == 0) System.out.println("검색 결과가 없다.");
+		if (printed == 0) System.out.println("검색 결과가 없습니다.");
 	}
 	
 	private String format2(double v) {

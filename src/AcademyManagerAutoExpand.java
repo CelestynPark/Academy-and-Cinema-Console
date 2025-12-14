@@ -24,7 +24,7 @@ public class AcademyManagerAutoExpand {
 	private static int readInt(Scanner sc) {
 		while (!sc.hasNextInt()) {
 			sc.next();
-			System.out.print("숫자를 입력해줘: ");
+			System.out.print("숫자를 입력해 주세요: ");
 		}
 		return sc.nextInt();
 	}
@@ -43,7 +43,7 @@ public class AcademyManagerAutoExpand {
 			int menu = readInt(sc);
 			
 			if (menu == 0) {
-				System.out.println("프로그램을 종료한다.");
+				System.out.println("프로그램을 종료합니다.");
 				break;
 			}
 			
@@ -75,7 +75,7 @@ public class AcademyManagerAutoExpand {
 				int courseId = readInt(sc);
 				
 				boolean ok = academy.enroll(studentId, courseId);
-				System.out.println(ok ? "수강 신청 완료." : "수강 신청에 실패했다. ID/중복/정원을 확인해줘.");
+				System.out.println(ok ? "수강 신청 완료." : "수강 신청에 실패했습니다. ID/중복/정원을 확인해 주세요.");
 			} else if (menu == 6) {
 				System.out.print("학생 ID: ");
 				int studentId = readInt(sc);
@@ -83,7 +83,7 @@ public class AcademyManagerAutoExpand {
 				int courseId = readInt(sc);
 				
 				boolean ok = academy.cancelEnrollment(studentId, courseId);
-				System.out.println(ok ? "수강 취소 완료." : "수강 취소에 실패했다. 신청 여부를 확인해줘.");
+				System.out.println(ok ? "수강 취소 완료." : "수강 취소에 실패했습니다. 신청 여부를 확인해 주세요.");
 			} else if (menu == 7) {
 				System.out.print("학생 ID: ");
 				int studentId = readInt(sc);
@@ -109,13 +109,13 @@ public class AcademyManagerAutoExpand {
 				int score = readInt(sc);
 				
 				boolean ok = academy.setScore(studentId, courseId, score);
-				System.out.println(ok ? "점수 입력/수정 완료." : "점수 입력/수정에 실패했다. 수강 상태와 점수 범위를 확인해줘.");
+				System.out.println(ok ? "점수 입력/수정 완료." : "점수 입력/수정에 실패했습니다. 수강 상태와 점수 범위를 확인해 주세요.");
 			} else if (menu == 12) {
 				System.out.print("이름 검색어: ");
 				String kw = readToken(sc);
 				academy.searchStudentsByName(kw);
 			} else {
-				System.out.println("잘못된 메뉴 번호다.");
+				System.out.println("잘못된 메뉴 번호입니다.");
 			}
 			
 			System.out.println();
